@@ -18,3 +18,15 @@
 16. [For Loop](For-Loop)
 17. [Break and Continue](Break-and-Continue)
 18. [Arrays](Arrays)
+
+### C# Methods
+
+1. [Methods](Methods)
+2. [Method Parameters](Method-Parameters)
+3. [Method Overloading](Method-Overloading)
+
+### C# Classes
+
+1. [OOP](OOP)
+2. [Classes and Objects](Classes-and-Objects)
+3. [Class Members](Class-Members)
