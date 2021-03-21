@@ -2,4 +2,4 @@
 | ---------------------------- |
 | [Home](https://github.com/MohanadSinan/tuwaiq.code.NET/wiki) |
 | [Introduction](Introduction) |
-| [Get Started](Get_Started)   |
+| [Get Started](Get-Started)   |
